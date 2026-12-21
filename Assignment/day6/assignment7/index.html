@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Course Management System</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f2f2f2;
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: black;
+        }
+
+        nav {
+            background-color:plum;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: brown;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+
+        .active {
+            color: green;
+            font-weight: bold;
+        }
+
+        .inactive {
+            color: red;
+            font-weight: bold;
+        }
+
+        .registration {
+            text-align: center;
+            margin: 20px;
+        }
+
+        footer {
+            background-color: plum;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1 id="mainHeading">
+        Sunbeam Course Management System
+    </h1>
+
+    <h2 id="subHeading">
+        Available Courses
+    </h2>
+
+    <nav id="navbar">
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">Modules</a>
+        <a href="#">Faculty</a>
+        <a href="#">Schedules</a>
+    </nav>
+
+    <table id="courseTable">
+
+        <tr>
+            <th>Course ID</th>
+            <th>Course Name</th>
+            <th>Duration</th>
+            <th>Status</th>
+        </tr>
+
+        <tr class="course">
+            <td>C101</td>
+            <td>PG-DAC</td>
+            <td>6 Months</td>
+            <td class="active">Active</td>
+        </tr>
+
+        <tr class="course">
+            <td>C102</td>
+            <td>PG-DBDA</td>
+            <td>6 Months</td>
+            <td class="active">Active</td>
+        </tr>
+
+        <tr class="course">
+            <td>C103</td>
+            <td>PG-DESD</td>
+            <td>6 Months</td>
+            <td class="inactive">Inactive</td>
+        </tr>
+
+        <tr class="course">
+            <td>C104</td>
+            <td>Python Web Development</td>
+            <td>1 Month</td>
+            <td class="active">Active</td>
+        </tr>
+
+        <tr class="course">
+            <td>C105</td>
+            <td>IoT</td>
+            <td>1 Month</td>
+            <td class="inactive">Inactive</td>
+        </tr>
+
+    </table>
+
+    <div class="registration">
+        <a href="#">Click Here for Course Registration</a>
+    </div>
+
+    <footer>
+        Copyright © Sunbeam Infotech
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
