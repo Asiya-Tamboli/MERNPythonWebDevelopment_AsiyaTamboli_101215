@@ -24,12 +24,12 @@ body {
 }
 
 h1 {
-    color: #174a7e;
+    color:crimson;
     margin-bottom: 20px;
 }
 
 h2 {
-    color: green;
+    color: rgb(161, 3, 85);
     margin: 15px 0;
 }
 
@@ -58,7 +58,7 @@ input {
 
 .btn {
     display: inline-block;
-    background-color: #174a7e;
+    background-color:fuchsia;
     color: white;
     padding: 12px 20px;
     margin-top: 20px;
@@ -70,7 +70,7 @@ input {
 }
 
 .btn:hover {
-    background-color: #0d3155;
+    background-color:hotpink;
 }
 
 .buttons {
@@ -78,5 +78,5 @@ input {
 }
 
 a {
-    color: #174a7e;
+    color:hotpink;
 }
